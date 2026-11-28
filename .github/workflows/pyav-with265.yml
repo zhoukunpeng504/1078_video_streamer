@@ -33,6 +33,6 @@ jobs:
         with:
           context: ./pyav-with265
           file: ./pyav-with265/Dockerfile
-          platforms: linux/amd64
+          platforms: linux/amd64,linux/arm64
           push: true
           tags: zhoukunpeng505/pyav-with265:${{ steps.timestamp.outputs.tag }}
