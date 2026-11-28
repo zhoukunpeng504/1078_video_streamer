@@ -1,5 +1,7 @@
 FROM ubuntu:20.04
 
+LABEL org.opencontainers.image.source="https://github.com/zhoukunpeng504/1078_video_streamer"
+
 ENV DEBIAN_FRONTEND=noninteractive \
     TZ=Asia/Shanghai \
     PKG_CONFIG_PATH=/usr/local/ffmpeg/lib/pkgconfig \
