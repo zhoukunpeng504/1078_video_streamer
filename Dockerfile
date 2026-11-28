@@ -1,5 +1,5 @@
-ARG PYAV_IMAGE
-FROM ${PYAV_IMAGE}
+#ARG PYAV_IMAGE
+FROM zhoukunpeng505/pyav-with265:20261128-152822
 
 WORKDIR /data/code
 COPY requirements-app.txt ./
