@@ -14,9 +14,5 @@ jobs:
     steps:
       - name: Check out source
         uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.9'
       - name: Compile Python sources
-        run: python -m compileall -q 1078_streamer_video.py utils
+        run: python3 -m compileall -q 1078_streamer_video.py utils
