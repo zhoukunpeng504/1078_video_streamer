@@ -1,0 +1,11 @@
+# PyAV is provided by the pyav-with265 base image and must not be replaced.
+psutil
+gevent==21.1.2
+requests
+redis
+flask
+flask-cors
+setproctitle
+bitstring
+cloudpickle
+gevent-websocket
